@@ -2,7 +2,7 @@ const english = {
   'Abre uma mensagem no Gmail.':'Opens a message in Gmail.',
   'Usar meu aplicativo de e-mail':'Use my email app',
   'quem sou eu':'about me',
-  'BOOTCAMP / EM ANDAMENTO':'BOOTCAMP / IN PROGRESS','Setembro de 2026':'September 2026','Em andamento':'In progress',
+  'BOOTCAMP / CONCLUÍDO':'BOOTCAMP / COMPLETED','Dezembro de 2026':'December 2026','Setembro de 2026':'September 2026','Em andamento':'In progress',
   'Java com Inteligência Artificial':'Java with Artificial Intelligence',
   'Aprofundamento em Java e inteligência artificial, complementando minha formação em desenvolvimento backend.':'Further study of Java and artificial intelligence, complementing my backend development education.',
   '02 / PRODUTIVIDADE & ORGANIZAÇÃO':'02 / PRODUCTIVITY & ORGANIZATION',
