@@ -34,6 +34,6 @@ nav a span{font-family:var(--mono);font-size:11px;letter-spacing:.6px;text-trans
 .stack-list article>.arrow{width:11px;height:11px}
 .wallet-shot{background:#0f1512}
 .projects-grid:has(.project-screenshot){display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:30px}.projects-grid::-webkit-scrollbar{display:none}.projects-grid:has(.project-screenshot) .project{flex:0 0 calc((100% - 30px)/2);scroll-snap-align:start}
-.carousel-nav{display:flex;justify-content:flex-end;gap:10px;margin-top:18px}
+.carousel{position:relative}.carousel-nav{position:absolute;top:40%;left:0;right:0;display:flex;justify-content:space-between;pointer-events:none;transform:translateY(-50%)}.carousel-nav .icon-button{pointer-events:auto;margin:0 12px;background:var(--bg);box-shadow:0 0 0 1px var(--line)}
 @media(max-width:700px){.projects-grid:has(.project-screenshot){gap:26px}.projects-grid:has(.project-screenshot) .project{flex-basis:100%}}
 @media(prefers-reduced-motion:reduce){.projects-grid{scroll-behavior:auto}}
