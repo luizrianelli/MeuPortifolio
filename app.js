@@ -111,3 +111,8 @@ if('IntersectionObserver' in window){
   contactObserver.observe(contactTitle);
 }else playContactTyping();
 reducedMotion.addEventListener('change',event=>{if(event.matches)finishContactTyping();});
+
+const track=document.querySelector('#projects-track');
+const step=dir=>track.scrollBy({left:dir*(track.firstElementChild.offsetWidth+30),behavior:reducedMotion.matches?'auto':'smooth'});
+document.querySelector('#proj-prev').addEventListener('click',()=>step(-1));
+document.querySelector('#proj-next').addEventListener('click',()=>step(1));

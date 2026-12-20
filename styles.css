@@ -32,3 +32,8 @@ nav a span{font-family:var(--mono);font-size:11px;letter-spacing:.6px;text-trans
 .arrow{display:inline-block;width:.7em;height:.7em;margin-left:.35em;vertical-align:-.02em;flex-shrink:0;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='square'%3E%3Cpath d='M4 12 12 4M5.5 4H12v6.5'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='square'%3E%3Cpath d='M4 12 12 4M5.5 4H12v6.5'/%3E%3C/svg%3E") center/contain no-repeat}
 .rack-unit>.arrow{width:12px;height:12px;margin-left:0;color:#c3f478}
 .stack-list article>.arrow{width:11px;height:11px}
+.wallet-shot{background:#0f1512}
+.projects-grid:has(.project-screenshot){display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:30px}.projects-grid::-webkit-scrollbar{display:none}.projects-grid:has(.project-screenshot) .project{flex:0 0 calc((100% - 30px)/2);scroll-snap-align:start}
+.carousel-nav{display:flex;justify-content:flex-end;gap:10px;margin-top:18px}
+@media(max-width:700px){.projects-grid:has(.project-screenshot){gap:26px}.projects-grid:has(.project-screenshot) .project{flex-basis:100%}}
+@media(prefers-reduced-motion:reduce){.projects-grid{scroll-behavior:auto}}

@@ -46,6 +46,7 @@ const english = {
 const englishAttributes = {
   'Interface da ToDo List com tarefas, listas e calendário':'ToDo List interface with tasks, lists and a calendar',
   'Ver repositório da ToDo List':'View the ToDo List repository',
+  'Ver repositório do Smart Wallet':'View the Smart Wallet repository','Tela inicial do Smart Wallet com saldo do mês, gráfico por categoria e metas':'Smart Wallet home screen with monthly balance, category chart and goals','Projeto anterior':'Previous project','Próximo projeto':'Next project','Projetos, role para o lado ou use as setas':'Projects, scroll sideways or use the arrows',
   'Luiz Rianelli, início':'Luiz Rianelli, home','Navegação principal':'Main navigation','Ativar tema claro':'Switch to light theme','Ativar tema escuro':'Switch to dark theme','Abrir menu':'Open menu','Explore as seções pelo rack':'Explore the sections through the rack','Ver apresentação do Nocturnia no LinkedIn':'View the Nocturnia presentation on LinkedIn','Ver repositório deste portfólio':'View this portfolio’s repository','Copiar e-mail':'Copy email','Cena do jogo Nocturnia':'A scene from Nocturnia'
 };
 const textNodes=[];const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
